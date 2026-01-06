@@ -1,0 +1,15 @@
+fastapi==0.110.0
+uvicorn==0.29.0
+
+# NLP
+nltk==3.8.1
+scikit-learn==1.4.1.post1
+numpy==1.26.4
+
+# PDF Parsing
+pdfplumber==0.10.4
+PyPDF2==3.0.1
+
+# Utilities
+python-multipart==0.0.9
+pydantic==2.6.4
